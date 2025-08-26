@@ -1,0 +1,5 @@
+.env
+.cache
+archive.zip
+df.pkl
+similarity.pkl
